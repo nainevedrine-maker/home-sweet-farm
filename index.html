@@ -103,7 +103,7 @@
 
 <header>
   <h1><img class="title-logo" src="img/logo.png" alt="Home Sweet Farm"></h1>
-  <div class="sub">Sweet Lake · Âge 1 · La cabane</div>
+  <div class="sub">La ferme d'Éden · 2026</div>
 </header>
 
 <div class="stage" id="stage">
@@ -120,10 +120,10 @@
       <rect x="116" y="82" width="12" height="10" rx="1" fill="#bfe3ff"/>
       <circle cx="70" cy="104" r="5" fill="#e8553f"/><circle cx="82" cy="106" r="5" fill="#e8553f"/><circle cx="210" cy="104" r="5" fill="#e8553f"/>
     </svg>
-    <div class="crate">La cabane se prépare…</div>
+    <div class="crate">La ferme se prépare…</div>
     <div class="bar"><i id="bar"></i><b id="tomate"></b></div>
     <div class="pct" id="pct">0 %</div>
-    <div class="tip" id="tip">Astuce : récolte, vends au stand et répare la cabane pour faire renaître le lac.</div>
+    <div class="tip" id="tip">Astuce : marche dans un jardin, les légumes sautent sur ta tour.</div>
     <div class="error" id="error" hidden></div>
   </div>
 </div>
@@ -134,7 +134,7 @@
 </footer>
 <button id="fs-exit" type="button" aria-label="Quitter le plein écran">✕</button>
 
-<script>var HSF_VERSION = "20261129-2259";</script>
+<script>var HSF_VERSION = "20261129-2324";</script>
 <script>document.write('<script src="Build/Web.loader.js?v=' + HSF_VERSION + '"><\/script>');</script>
 <script>
   (function () {
@@ -147,12 +147,12 @@
     var instance = null;
     // Tips while the game loads (21/11).
     var tips = [
-      "Astuce : récolte, vends au stand et répare la cabane pour faire renaître le lac.",
-      "Astuce : choisis ton compagnon : il ramène l'argent du stand pendant que tu travailles.",
-      "Astuce : un coffre t'attend chaque jour près de la cabane.",
-      "Astuce : les défis de rythme rapportent une belle prime si tu vas vite.",
-      "Astuce : le chariot d'Eden porte encore plus de produits d'un coup.",
-      "Astuce : le bouton appareil photo garde un souvenir de ta ferme."
+      "Astuce : marche dans un jardin, les légumes sautent sur ta tour.",
+      "Astuce : traverse la centrale de tri pour déposer ta tour sur les tables.",
+      "Astuce : le stand vend tout seul ; ramasse l'argent devant le stand.",
+      "Astuce : reste sur une case d'amélioration, ton argent s'y verse peu à peu.",
+      "Astuce : l'enclos à œufs grandit à chaque niveau, jusqu'à la montagne d'œufs.",
+      "Astuce : une tour plus haute = plus de produits à chaque voyage."
     ];
     var tipEl = document.getElementById("tip"), tipI = 0;
     var tipTimer = setInterval(function () {
